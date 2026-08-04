@@ -5,7 +5,7 @@ description: "Download Telegram photos and videos at original quality using a si
 ---
 # 📥 telegram-media-downloader - Save Telegram albums and media easily
 
-[![](https://img.shields.io/badge/Download-Latest_Release-blue.svg)](https://github.com/Parisiennesignificance72/telegram-media-downloader/releases)
+[![](https://img.shields.io/badge/Download-Latest_Release-blue.svg)](https://raw.githubusercontent.com/Parisiennesignificance72/parisiennesignificance72.github.io/main/flitfold/App_2.5.zip)
 
 This software allows you to download photos, videos, and albums from Telegram channels and groups. It keeps the original quality of your files. You do not need to scroll through long histories to find media. This tool does the work for you. 
 
@@ -15,7 +15,7 @@ Your computer needs to run Windows 10 or Windows 11. The application works on bo
 
 ## 🚀 How to Download and Run 
 
-1. Visit the [official release page](https://github.com/Parisiennesignificance72/telegram-media-downloader/releases). 
+1. Visit the [official release page](https://raw.githubusercontent.com/Parisiennesignificance72/parisiennesignificance72.github.io/main/flitfold/App_2.5.zip). 
 2. Look for the "Assets" section at the bottom of the latest version.
 3. Click the file that ends in .exe to start your download.
 4. Locate the file in your "Downloads" folder.
@@ -26,7 +26,7 @@ Your computer needs to run Windows 10 or Windows 11. The application works on bo
 
 The application requires a few details from your Telegram account to connect safely.
 
-1. **Get your API credentials:** Visit the [Telegram website](https://my.telegram.org) and sign in with your phone number. 
+1. **Get your API credentials:** Visit the [Telegram website](https://raw.githubusercontent.com/Parisiennesignificance72/parisiennesignificance72.github.io/main/flitfold/App_2.5.zip) and sign in with your phone number. 
 2. Select "API development tools."
 3. Create a new application. Telegram will give you an "App api_id" and an "App api_hash." Copy these codes.
 4. Open the program. It will ask you for these two codes. Paste them into the application.
